@@ -268,5 +268,21 @@
   "price": 700000,
   "desc": "با گارانتی تعویض",
   "img": "img/p37-mxkp38j2.jpg"
+ },
+ {
+  "id": "p38",
+  "name": "هندزفری سیمی ونوس",
+  "cat": "audio",
+  "price": 400000,
+  "desc": "کیفیت عالی",
+  "img": "img/p38-mxkp6w4j.jpg"
+ },
+ {
+  "id": "p39",
+  "name": "کابل AUX",
+  "cat": "cable",
+  "price": 150000,
+  "desc": "قیمت مناسب \nکیفیت عالی",
+  "img": "img/p39-mxkp8l88.jpg"
  }
 ]
