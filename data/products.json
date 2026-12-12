@@ -168,5 +168,27 @@
   "cat": "audio",
   "price": 450000,
   "img": "img/p24-mxkmmoxf.jpg"
+ },
+ {
+  "id": "p25",
+  "name": "کلگی شارژ سریع سامسونگ S10",
+  "cat": "power",
+  "price": 600000,
+  "img": "img/p25-mxko85wb.jpg"
+ },
+ {
+  "id": "p26",
+  "name": "تبدیل OTG ریمکس اصلی",
+  "cat": "cable",
+  "price": 100000,
+  "img": "img/p26-mxko8x1k.jpg"
+ },
+ {
+  "id": "p27",
+  "name": "کابل شارژ S36T",
+  "cat": "cable",
+  "price": 500000,
+  "desc": "تایپ سی به USB\nچراغ دار",
+  "img": "img/p27-mxkobbn7.jpg"
  }
 ]
