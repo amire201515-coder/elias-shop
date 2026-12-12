@@ -190,5 +190,20 @@
   "price": 500000,
   "desc": "تایپ سی به USB\nچراغ دار",
   "img": "img/p27-mxkobbn7.jpg"
+ },
+ {
+  "id": "p28",
+  "name": "کابل شبکه LAN سه متری",
+  "cat": "cable",
+  "price": 600000,
+  "img": "img/p28-mxkodpcn.jpg"
+ },
+ {
+  "id": "p29",
+  "name": "کابل شارژ تایپ C به تایپ C",
+  "cat": "cable",
+  "price": 650000,
+  "desc": "مدل 369",
+  "img": "img/p29-mxkoh0ei.jpg"
  }
 ]
