@@ -205,5 +205,37 @@
   "price": 650000,
   "desc": "مدل 369",
   "img": "img/p29-mxkoh0ei.jpg"
+ },
+ {
+  "id": "p30",
+  "name": "کابل شارژ آیفون",
+  "cat": "cable",
+  "price": 450000,
+  "desc": "USB به آیفون",
+  "img": "img/p30-mxkoq9m7.jpg"
+ },
+ {
+  "id": "p31",
+  "name": "کابل HDMI با گارانتی",
+  "cat": "cable",
+  "price": 1000000,
+  "desc": "با کیفیت 4K",
+  "img": "img/p31-mxkorhl1.jpg"
+ },
+ {
+  "id": "p32",
+  "name": "کابل AUX",
+  "cat": "cable",
+  "price": 400000,
+  "desc": "با کیفیت و گارانتی",
+  "img": "img/p32-mxkosfuy.jpg"
+ },
+ {
+  "id": "p33",
+  "name": "شارژر اصلی سامسونگ ۲۵W",
+  "cat": "power",
+  "price": 1750000,
+  "desc": "دارای کیفیت عالی\nبدون نیاز به تبدیل",
+  "img": "img/p33-mxkovail.jpg"
  }
 ]
