@@ -321,5 +321,19 @@
   "cat": "audio",
   "price": 400000,
   "img": "img/p44-mxkphg50.jpg"
+ },
+ {
+  "id": "p45",
+  "name": "هندزفری مدل E16",
+  "cat": "audio",
+  "price": 450000,
+  "img": "img/p45-mxkpoe9u.jpg"
+ },
+ {
+  "id": "p46",
+  "name": "کابل پاور کامپیوتر و غیره",
+  "cat": "cable",
+  "price": 650000,
+  "img": "img/p46-mxkpp8me.jpg"
  }
 ]
