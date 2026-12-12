@@ -260,5 +260,13 @@
   "cat": "cable",
   "price": 500000,
   "img": "img/p36-mxkp0z5o.jpg"
+ },
+ {
+  "id": "p37",
+  "name": "کابل شارژ تایپ سی C مدل ATONE",
+  "cat": "cable",
+  "price": 700000,
+  "desc": "با گارانتی تعویض",
+  "img": "img/p37-mxkp38j2.jpg"
  }
 ]
