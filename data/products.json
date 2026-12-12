@@ -284,5 +284,42 @@
   "price": 150000,
   "desc": "قیمت مناسب \nکیفیت عالی",
   "img": "img/p39-mxkp8l88.jpg"
+ },
+ {
+  "id": "p40",
+  "name": "شارژر مسافرتی به همراه کابل میکرو",
+  "cat": "power",
+  "price": 650000,
+  "desc": "شارژر به همراه کابل میکرو",
+  "img": "img/p40-mxkpb5nm.jpg"
+ },
+ {
+  "id": "p41",
+  "name": "تبدیل سه راهی اصلی",
+  "cat": "cable",
+  "price": 160000,
+  "img": "img/p41-mxkpcbm6.jpg"
+ },
+ {
+  "id": "p42",
+  "name": "AUX مدل 369",
+  "cat": "cable",
+  "price": 250000,
+  "img": "img/p42-mxkpda9u.jpg"
+ },
+ {
+  "id": "p43",
+  "name": "کابل HDMI یک و نیم متری",
+  "cat": "cable",
+  "price": 700000,
+  "desc": "کنفی",
+  "img": "img/p43-mxkpehbv.jpg"
+ },
+ {
+  "id": "p44",
+  "name": "هندزفری سیمی",
+  "cat": "audio",
+  "price": 400000,
+  "img": "img/p44-mxkphg50.jpg"
  }
 ]
